@@ -1,0 +1,5 @@
+COMPUTADORA,MOVIL,ACCESORIOS
+Objeto para copmputarizador,Objeto para realizar llamadas,Objetos varios
+Este producto tiene beneficio tributario (+18%),Este producto no tiene beneficio tributario,Este producto no tiene beneficio tributario
+652,792,153
+57535,66860,47650
